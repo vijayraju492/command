@@ -20,6 +20,10 @@ cd docker-demo
 
 create index.html file 
 
+
+
+
+
 create docker file 
 
 FROM nginx 
